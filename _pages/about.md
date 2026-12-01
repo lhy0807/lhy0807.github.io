@@ -35,4 +35,4 @@ I also worked with [Prof. Huaizu Jiang](https://jianghz.me/) and [Prof. Taskin P
 
 I serve as a reviewer for conferences such as ICRA, IROS, RSS, CoRL, CVPR, ECCV, ICCV, NeurIPS, WACV, Humanoids, AAAI, HRI, and CHI, as well as journals including T-RO, T-RL, and RA-L.
 
-<span style="color: red;">My team at NVIDIA is always looking for self-motivated research interns. Please drop me a line if you are interested!</span>
+<!-- <span style="color: red;">My team at NVIDIA is always looking for self-motivated research interns. Please drop me a line if you are interested!</span> -->
